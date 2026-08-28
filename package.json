@@ -1,0 +1,35 @@
+{
+  "name": "virtuals-acf",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "create-dbc-config": "tsx src/create_dbc_config.s.ts",
+    "create-dbc-pool": "tsx src/create_dbc_pool.s.ts",
+    "swap": "tsx src/swap2.ts",
+    "create-acf": "tsx src/create_acf.ts",
+    "migrate-dbc-to-damm-v2": "tsx src/migrate_dbc_to_damm_v2.s.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Dann",
+  "license": "ISC",
+  "packageManager": "pnpm@10.28.1",
+  "devDependencies": {
+    "@types/bn.js": "^5.2.0",
+    "@types/node": "^26.4.0",
+    "tsx": "^4.23.12",
+    "typescript": "^7.0.2"
+  },
+  "dependencies": {
+    "@meteora-ag/cp-amm-sdk": "^1.4.7",
+    "@meteora-ag/dlmm": "^1.9.14",
+    "@meteora-ag/dynamic-bonding-curve-sdk": "^1.5.11",
+    "@solana/spl-token": "^0.4.15",
+    "@solana/web3.js": "^1.98.4",
+    "bn.js": "^5.2.5",
+    "dotenv": "^17.4.2",
+    "jito-ts": "^4.2.1"
+  }
+}
