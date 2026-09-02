@@ -57,7 +57,7 @@ function encodeBase58(bytes: Uint8Array): string {
   );
 }
 
-const BASE_MINT = new PublicKey("aoTKJQaySWnKwBABtmgHcJcFZQ43GdAbvCGRhZs6b8o");
+const BASE_MINT = new PublicKey("YOUR_BASE_MINT_ADDRESS");
 const QUOTE_MINT = NATIVE_MINT;
 const KEYPAIR_FILE = "FILE_PATH";
 

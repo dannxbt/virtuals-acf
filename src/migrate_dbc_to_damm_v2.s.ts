@@ -21,9 +21,7 @@ async function migrateToDammV2() {
 
   const connection = new Connection(rpc.mainnet, "confirmed");
 
-  const baseMint = new PublicKey(
-    "aoTKJQaySWnKwBABtmgHcJcFZQ43GdAbvCGRhZs6b8o",
-  );
+  const baseMint = new PublicKey("YOUR_BASE_MINT_ADDRESS");
   console.log(`Base mint: ${baseMint.toString()}`);
 
   try {

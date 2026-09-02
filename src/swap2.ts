@@ -19,12 +19,10 @@ async function swapPartialFill() {
   console.log(`Using wallet: ${wallet.publicKey.toString()}`);
 
   const payer = loadKeypair("keypair1.json");
-  const connection = new Connection(rpc.mainnet, "confirmed");
+  const connection = new Connection(rpc.devnet, "confirmed");
 
   // Set baseMint according to prompt instruction
-  const baseMint = new PublicKey(
-    "aoTKJQaySWnKwBABtmgHcJcFZQ43GdAbvCGRhZs6b8o",
-  );
+  const baseMint = new PublicKey("YOUR_BASE_MINT_ADDRESS");
   console.log(`Using baseMint: ${baseMint.toString()}`);
 
   try {
@@ -53,7 +51,9 @@ async function swapPartialFill() {
       ? 9
       : poolConfigState.tokenDecimal;
     const amountIn = convertToLamports(0.2, quoteDecimals);
-    console.log(`Partial fill amountIn (0.2 quote tokens): ${amountIn.toString()}`);
+    console.log(
+      `Partial fill amountIn (0.2 quote tokens): ${amountIn.toString()}`,
+    );
 
     const currentPoint = await getCurrentPoint(
       connection,

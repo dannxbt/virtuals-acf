@@ -20,11 +20,9 @@ async function createPool() {
   const poolCreator = loadKeypair("keypair1.json");
   console.log(`Pool creator wallet: ${poolCreator.publicKey.toString()}`);
 
-  const connection = new Connection(rpc.mainnet, "confirmed");
+  const connection = new Connection(rpc.devnet, "confirmed");
 
-  const configAddress = new PublicKey(
-    "4gsC9jrsVuaU5ofsAHEc2jHspHZeAWrfkxejWX9vPvTo",
-  );
+  const configAddress = new PublicKey("YOUR_CONFIG_ADDRESS");
   console.log(`Using config: ${configAddress.toString()}`);
 
   try {

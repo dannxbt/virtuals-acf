@@ -28,18 +28,14 @@ async function buildCurveAndCreateConfig() {
   const wallet = loadKeypair("keypair1.json");
   console.log(`Using wallet: ${wallet.publicKey.toString()}`);
 
-  const connection = new Connection(rpc.mainnet, "confirmed");
+  const connection = new Connection(rpc.devnet, "confirmed");
 
   const config = Keypair.generate();
   console.log(`Config account: ${config.publicKey.toString()}`);
 
-  const feeClaimer = new PublicKey(
-    "Dc85YcHkAWs62ndssWcGN5V4xYaQzPzgUDiRGtvnZas6",
-  );
+  const feeClaimer = new PublicKey("YOUR_FEE_CLAIMER_ADDRESS");
 
-  const leftoverReceiver = new PublicKey(
-    "Dc85YcHkAWs62ndssWcGN5V4xYaQzPzgUDiRGtvnZas6",
-  );
+  const leftoverReceiver = new PublicKey("YOUR_LEFTOVER_RECEIVER_ADDRESS");
 
   const curveConfig = buildCurve({
     token: {
